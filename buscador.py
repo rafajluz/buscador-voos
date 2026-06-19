@@ -5,7 +5,7 @@ from urllib.parse import quote
 
 import config
 
-DB_PATH = "/home/ubuntu/buscador-voos/historico.db"
+DB_PATH = "historico.db"
 API_URL = "https://api.travelpayouts.com/aviasales/v3/prices_for_dates"
 
 
